@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>manages app</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>YXtyW2jOPXmZ10tuXlecOXe6HSjORms3zfEwDynbKa4=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>system admin</name>

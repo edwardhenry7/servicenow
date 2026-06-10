@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-10 10:05:26</sys_created_on>
-        <sys_id>8db78a078351cf9099b1f9a6feaad301</sys_id>
         <sys_name>Class</sys_name>
         <sys_package display_value="Dragx" source="9ba686838351cf9099b1f9a6feaad366">9ba686838351cf9099b1f9a6feaad366</sys_package>
         <sys_policy/>
@@ -67,4 +66,18 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_dictionary>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Dragx">9ba686838351cf9099b1f9a6feaad366</claim_owner_scope>
+        <claim_timestamp>19eb11011330000001</claim_timestamp>
+        <metadata_update_name>sys_dictionary_u_newrecord_sys_class_name</metadata_update_name>
+        <previous_claim_app_version>1.0.0</previous_claim_app_version>
+        <previous_claim_name>Dragx</previous_claim_name>
+        <previous_claim_scope>9ba686838351cf9099b1f9a6feaad366</previous_claim_scope>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 10:24:40</sys_created_on>
+        <sys_id>f61c4e4f8351cf9099b1f9a6feaad30a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 10:24:40</sys_updated_on>
+    </sys_claim>
 </record_update>
